@@ -87,6 +87,7 @@ Polymarket is a decentralized information markets platform where users can trade
 
 - [polymarket-apis](https://pypi.org/project/polymarket-apis/) - Unified Polymarket APIs with Pydantic models for CLOB, Gamma, Data, Web3, WebSocket, and GraphQL clients
 - [py-clob-client](https://pypi.org/project/py-clob-client/) - Official Python client for Polymarket's CLOB with order execution and market data
+- [predmarket-exec-py](https://github.com/Tomsabay/predmarket-exec-py) - Zero-dependency Python Polymarket CLOB + Kalshi v2 unified L2 orderbook normalizer, fee-aware cross-venue VWAP arbitrage calculator, idempotent order-state machine, and pre-trade risk circuit breakers
 
 ### JavaScript/TypeScript
 
