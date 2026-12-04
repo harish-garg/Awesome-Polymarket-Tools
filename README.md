@@ -51,6 +51,7 @@ Polymarket is a decentralized information markets platform where users can trade
 - [PolyTrack](https://polytrack.org/) - Comprehensive whale tracking with real-time alerts, leaderboards, P&L tracking, and detailed trader profiles
 - [Polywhaler](https://polywhaler.com/) - Track $10k+ trades with insider activity detection and AI-powered predictions
 - [Poly Whales Tracker](https://polywhalestracker.com/) - Elite trader monitoring with real-time alerts and historical performance analysis
+- [SharpWake](https://sharpwake.com/) - Whale, new-wallet and sharp-move alerts on Telegram with a public delay-adjusted track record per signal type, a board of traders worth copying and Polymarket Wrapped 2026
 
 ### General Analytics
 
@@ -128,6 +129,7 @@ Polymarket is a decentralized information markets platform where users can trade
 ### AI Agent Integrations (MCP)
 
 - [Sim.ai - Polymarket](https://sim.ai/mcp/polymarket) - MCP integration for AI agents with market listing, price data, and order book access
+- [SharpWake MCP](https://sharpwake.com/api) - Remote MCP server (https://api.sharpwake.com/mcp) with signal track records, recent whale signals and top wallets; free, with live data paid per call via x402
 
 ### API Marketplaces
 
