@@ -118,6 +118,8 @@ Polymarket is a decentralized information markets platform where users can trade
 
 ## Data APIs & Aggregators
 
+- [Prediction Markets Intelligence API & MCP Server](https://github.com/matiascorrea2024-star/prediction-markets-intelligence-api) - Zero-dependency REST API & stdio MCP server unifying Polymarket (Gamma), Kalshi (v2), and Manifold Markets odds, bid/ask spreads, 24h volume leaders, and cross-market arbitrage scanning
+
 - [FinFeedAPI - Prediction Markets](https://finfeed.io/api/prediction-markets) - Unified API for Polymarket, Kalshi, Myriad, and Manifold with OHLCV data
 - [Polymarket Gamma API](https://gamma-api.polymarket.com/) - Official market metadata and event data API
 - [Polymarket CLOB API](https://clob.polymarket.com/) - Official trading API with order book data and execution
