@@ -75,6 +75,7 @@ Polymarket is a decentralized information markets platform where users can trade
 
 - [polymarket-spike-bot](https://github.com/username/polymarket-spike-bot) - High-frequency spike detection bot with real-time monitoring and automated execution
 - [polymarket-trading](https://github.com/username/polymarket-trading) - Command-line trading tool with simple CLI interface
+- [Fera Terra](https://feraterra.app/) - Local C++23 L3 FIFO order-book backtester and py-clob-client paper-trading simulator with queue-position and cancel-latency modeling
 
 ### Copy Trading
 
