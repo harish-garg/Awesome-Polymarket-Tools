@@ -122,6 +122,7 @@ Polymarket is a decentralized information markets platform where users can trade
 - [Polymarket Gamma API](https://gamma-api.polymarket.com/) - Official market metadata and event data API
 - [Polymarket CLOB API](https://clob.polymarket.com/) - Official trading API with order book data and execution
 - [Bitquery Polymarket GraphQL](https://graphql.bitquery.io/) - Blockchain data and smart contract events for on-chain analytics
+- [NeuPortal Forecast Ledger](https://neuportal.ai/experiment) - Public log of 7,400+ AI model forecasts on Polymarket questions, each stored with the market price at the time of the call, SHA-256-hashed and timestamped into Bitcoin with OpenTimestamps, then Brier-scored when the market resolves. Free; data CC BY 4.0 on [Zenodo](https://doi.org/10.5281/zenodo.24051884), proof files on [GitHub](https://github.com/neuportalai-ui/experiment-proofs).
 
 ## Infrastructure & Integrations
 
