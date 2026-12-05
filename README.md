@@ -75,6 +75,7 @@ Polymarket is a decentralized information markets platform where users can trade
 
 - [polymarket-spike-bot](https://github.com/username/polymarket-spike-bot) - High-frequency spike detection bot with real-time monitoring and automated execution
 - [polymarket-trading](https://github.com/username/polymarket-trading) - Command-line trading tool with simple CLI interface
+- [VaultBook Lite](https://github.com/franvault/vaultbook-lite) - Pure-Rust, zero-npm, read-only Polymarket CLOB V2 L2 orderbook TUI, latency/gap monitor, deterministic shadow simulator, and local SQLite audit logger with compile-time egress host allowlisting (MIT/Apache-2.0)
 
 ### Copy Trading
 
