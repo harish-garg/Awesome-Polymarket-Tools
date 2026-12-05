@@ -58,6 +58,8 @@ Polymarket is a decentralized information markets platform where users can trade
 - [loki.red Polymarket Stats](https://www.loki.red/polymarket/) - Comprehensive Polymarket statistics and market insights
 - [Dune Analytics - Polymarket Dashboards](https://dune.com/browse/dashboards?q=polymarket) - Multiple community-created dashboards for volume tracking, open interest, and user analytics
 - [Bitquery Polymarket API](https://bitquery.io/) - Blockchain data and on-chain analytics for Polymarket smart contracts
+- [OracleGuard](https://github.com/spleyapp/oracle-guard-mcp) - Open-source (MIT), 100% read-only Polymarket/Limitless/Kalshi resolution-trap & UMA dispute risk auditor, public Polygon portfolio hazard scanner, and MCP server (`https://oracleguard.netlify.app`)
+- [PolyTax8949](https://github.com/spleyapp/polytax-8949-mcp) - Open-source (MIT), 100% read-only Polymarket 2026 tax-loss harvest scanner, expired $0 position detector, and Form 8949/1099-DA CLI & MCP server (`https://polytax8949.netlify.app`)
 
 ## Trading Bots & Automation
 
