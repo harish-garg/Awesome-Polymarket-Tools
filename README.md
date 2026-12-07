@@ -54,6 +54,7 @@ Polymarket is a decentralized information markets platform where users can trade
 
 ### General Analytics
 
+- [PrognosX](https://prognosx.com/en?src=github) - Free sports analytics on Polymarket markets: form, H2H and big wallets
 - [Polymarket Analytics](https://polymarket-analytics.com/) - Market search, activity monitoring, and portfolio tracking across multiple platforms
 - [loki.red Polymarket Stats](https://www.loki.red/polymarket/) - Comprehensive Polymarket statistics and market insights
 - [Dune Analytics - Polymarket Dashboards](https://dune.com/browse/dashboards?q=polymarket) - Multiple community-created dashboards for volume tracking, open interest, and user analytics
