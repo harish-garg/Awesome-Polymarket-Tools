@@ -58,7 +58,7 @@ Polymarket is a decentralized information markets platform where users can trade
 - [loki.red Polymarket Stats](https://www.loki.red/polymarket/) - Comprehensive Polymarket statistics and market insights
 - [Dune Analytics - Polymarket Dashboards](https://dune.com/browse/dashboards?q=polymarket) - Multiple community-created dashboards for volume tracking, open interest, and user analytics
 - [Bitquery Polymarket API](https://bitquery.io/) - Blockchain data and on-chain analytics for Polymarket smart contracts
-
+- [PolyAudit](https://polyaudit.site) — 100% read-only Polymarket wallet auditor: blind 50/50 OOS backtest, +3¢ copy-slippage simulation, bond-farm / YES+NO arbitrage / thin-books (<$50K) trap detector, and bankroll sizing. ([Live 169-Whale Benchmark](https://polyaudit.site/traps))
 ## Trading Bots & Automation
 
 ### Official & Featured
