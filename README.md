@@ -128,6 +128,7 @@ Polymarket is a decentralized information markets platform where users can trade
 ### AI Agent Integrations (MCP)
 
 - [Sim.ai - Polymarket](https://sim.ai/mcp/polymarket) - MCP integration for AI agents with market listing, price data, and order book access
+- [Odds to Edge MCP](https://github.com/0xfourkane/odds-to-edge-mcp) - Free open-source remote MCP server that reads a Polymarket or Kalshi market link and returns fee, break-even, expected value, Kelly stake and cross-platform arbitrage
 
 ### API Marketplaces
 
