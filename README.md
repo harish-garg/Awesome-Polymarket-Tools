@@ -54,6 +54,7 @@ Polymarket is a decentralized information markets platform where users can trade
 
 ### General Analytics
 
+- [Sensum Polymarket Radar](https://github.com/unitxfi/sensum-polymarket-radar) - Zero-dependency Python/npx radar for live non-sports Polymarket markets & multi-leg Combos: cross-checks breaking rumor spikes against L0 primary sources & external market GDI flows, and audits 2–5 leg Combo conditional correlation vs. naive parlay pricing via MCP or Base Mainnet x402 ($0.002/$0.02)
 - [Polymarket Analytics](https://polymarket-analytics.com/) - Market search, activity monitoring, and portfolio tracking across multiple platforms
 - [loki.red Polymarket Stats](https://www.loki.red/polymarket/) - Comprehensive Polymarket statistics and market insights
 - [Dune Analytics - Polymarket Dashboards](https://dune.com/browse/dashboards?q=polymarket) - Multiple community-created dashboards for volume tracking, open interest, and user analytics
