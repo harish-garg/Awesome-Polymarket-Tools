@@ -50,11 +50,10 @@ Polymarket is a decentralized information markets platform where users can trade
 
 - [PolyTrack](https://polytrack.org/) - Comprehensive whale tracking with real-time alerts, leaderboards, P&L tracking, and detailed trader profiles
 - [Polywhaler](https://polywhaler.com/) - Track $10k+ trades with insider activity detection and AI-powered predictions
-- [Poly Whales Tracker](https://polywhalestracker.com/) - Elite trader monitoring with real-time alerts and historical performance analysis
+- [PolyMerlin](https://polymerlin.com/) - Tracks large-wallet buys and their record after fees by entry-price band, with free Telegram alerts
 
 ### General Analytics
 
-- [Polymarket Analytics](https://polymarket-analytics.com/) - Market search, activity monitoring, and portfolio tracking across multiple platforms
 - [loki.red Polymarket Stats](https://www.loki.red/polymarket/) - Comprehensive Polymarket statistics and market insights
 - [Dune Analytics - Polymarket Dashboards](https://dune.com/browse/dashboards?q=polymarket) - Multiple community-created dashboards for volume tracking, open interest, and user analytics
 - [Bitquery Polymarket API](https://bitquery.io/) - Blockchain data and on-chain analytics for Polymarket smart contracts
@@ -131,7 +130,6 @@ Polymarket is a decentralized information markets platform where users can trade
 
 ### API Marketplaces
 
-- [Polymark.et](https://polymark.et/) - Comprehensive directory of Polymarket tools and products
 
 ## Educational Resources
 
