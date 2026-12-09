@@ -127,6 +127,7 @@ Polymarket is a decentralized information markets platform where users can trade
 
 ### AI Agent Integrations (MCP)
 
+- [UnitX MCP](https://github.com/unitxfi/unitx-mcp) - Non-custodial Polymarket CLOB V2 & cross-market execution MCP server (`https://unitxfi.com/mcp`) featuring live L2 orderbooks, event dislocation radar, multi-leg combo correlation auditing, Brier score tracking, and EIP-712 Polygon order routing.
 - [Sim.ai - Polymarket](https://sim.ai/mcp/polymarket) - MCP integration for AI agents with market listing, price data, and order book access
 
 ### API Marketplaces
