@@ -128,6 +128,7 @@ Polymarket is a decentralized information markets platform where users can trade
 ### AI Agent Integrations (MCP)
 
 - [Sim.ai - Polymarket](https://sim.ai/mcp/polymarket) - MCP integration for AI agents with market listing, price data, and order book access
+- [Slay Predict MCP](https://www.slay.money/ai/polymarket-mcp) - Remote MCP server to search, quote and trade Polymarket and Hyperliquid HIP-4 markets, with $1,000 of practice money for agents
 
 ### API Marketplaces
 
