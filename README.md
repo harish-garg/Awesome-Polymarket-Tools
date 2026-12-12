@@ -128,6 +128,8 @@ Polymarket is a decentralized information markets platform where users can trade
 ### AI Agent Integrations (MCP)
 
 - [Sim.ai - Polymarket](https://sim.ai/mcp/polymarket) - MCP integration for AI agents with market listing, price data, and order book access
+- [Arb-Radar OSS](https://github.com/233333hi/arb-radar-oss) - Pure-stdlib read-only stdio MCP server for cross-venue Polymarket, Kalshi, and Manifold vig and maker/taker fee-frontier telemetry
+- [PolyArb OSS](https://github.com/233333hi/polyarb-oss) - Pure-stdlib read-only binary prediction-market orderbook vig, arbitrage gap, and Quarter-Kelly math verifier (MIT)
 
 ### API Marketplaces
 
