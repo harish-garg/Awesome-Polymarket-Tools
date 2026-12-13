@@ -123,6 +123,8 @@ Polymarket is a decentralized information markets platform where users can trade
 - [Polymarket CLOB API](https://clob.polymarket.com/) - Official trading API with order book data and execution
 - [Bitquery Polymarket GraphQL](https://graphql.bitquery.io/) - Blockchain data and smart contract events for on-chain analytics
 
+- [CLOB Radar](https://clobradar.com/) - Real-time Polymarket CLOB LP reward Q-scores (8,600+ pools), +216 bps Kalshi arb, Weather 2.0 METAR/NWP telemetry, 0/0 bps Builder V2 signing ([docs](https://clobradar.com/docs)), open-source [MCP server](https://github.com/basedrick/clobradar-mcp) & [Chrome MV3 overlay](https://github.com/basedrick/clobradar-poly-overlay)
+
 ## Infrastructure & Integrations
 
 ### AI Agent Integrations (MCP)
