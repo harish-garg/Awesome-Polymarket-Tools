@@ -40,6 +40,8 @@ Polymarket is a decentralized information markets platform where users can trade
 
 - [PolymarketOddsConverter](https://addons.mozilla.org/en-US/firefox/addon/polymarketoddsconverter/) - Converts probabilities to decimal odds (also available for Chrome)
 
+- [Sharp Polymarket Overlay](https://github.com/adityawirawan002/sharp-polymarket-overlay) - Open-source Firefox & Chrome MV3 extension showing live Polymarket whale prints and multi-wallet cluster scores on market pages
+
 ## Productivity Platform Extensions
 
 - [Polymarket Extension for Raycast](https://www.raycast.com/extensions/polymarket) - Search and view Polymarket markets directly from Raycast with price charts, volume tracking, and real-time data
@@ -51,6 +53,8 @@ Polymarket is a decentralized information markets platform where users can trade
 - [PolyTrack](https://polytrack.org/) - Comprehensive whale tracking with real-time alerts, leaderboards, P&L tracking, and detailed trader profiles
 - [Polywhaler](https://polywhaler.com/) - Track $10k+ trades with insider activity detection and AI-powered predictions
 - [Poly Whales Tracker](https://polywhalestracker.com/) - Elite trader monitoring with real-time alerts and historical performance analysis
+
+- [Sharp](https://sharp.monis.dpdns.org/) - Real-time Polymarket whale print & multi-wallet convergence radar (0-100 score) with free live feed, keyless MCP server, and Discord/Telegram alerts
 
 ### General Analytics
 
@@ -128,6 +132,8 @@ Polymarket is a decentralized information markets platform where users can trade
 ### AI Agent Integrations (MCP)
 
 - [Sim.ai - Polymarket](https://sim.ai/mcp/polymarket) - MCP integration for AI agents with market listing, price data, and order book access
+
+- [CrossArb](https://arb.monis.dpdns.org/) - Open-source Polymarket vs Kalshi arbitrage & spread scanner with keyless Streamable HTTP MCP server (`https://arb.monis.dpdns.org/mcp`)
 
 ### API Marketplaces
 
