@@ -118,6 +118,7 @@ Polymarket is a decentralized information markets platform where users can trade
 
 ## Data APIs & Aggregators
 
+- [1322 Monitors](https://1322.io/use-cases/prediction-markets) - Real-time WebSocket feeds for Truth Social (`@realDonaldTrump`, `@WhiteHouse`, or any public account), X (Twitter), and 21 breaking news outlets, plus free 60s-delayed public post counters for [Trump](https://1322.io/track/trump-truth-social) and [Elon Musk](https://1322.io/track/elon-musk-tweets) and a keyless [sandbox](https://1322.io/sandbox)
 - [FinFeedAPI - Prediction Markets](https://finfeed.io/api/prediction-markets) - Unified API for Polymarket, Kalshi, Myriad, and Manifold with OHLCV data
 - [Polymarket Gamma API](https://gamma-api.polymarket.com/) - Official market metadata and event data API
 - [Polymarket CLOB API](https://clob.polymarket.com/) - Official trading API with order book data and execution
