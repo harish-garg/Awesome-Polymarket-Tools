@@ -65,6 +65,7 @@ Polymarket is a decentralized information markets platform where users can trade
 
 - [Polymarket Agents](https://github.com/Polymarket/agents) - Official AI agents framework with LLM integration, autonomous trading capabilities, and modular architecture
 - [poly-market-maker](https://github.com/Polymarket/poly-market-maker) - Official CLOB market maker with bands or AMM strategy and Docker support
+- [polymarket-kalshi-arbitrage-bot-template](https://github.com/Stayfinmatch/polymarket-kalshi-arbitrage-bot-template) - Zero-dependency Python & Node.js arbitrage bot for fee-adjusted Polymarket vs. Kalshi spreads, $500/$2,500 CLOB Level-2 VWAP slippage walks, Telegram/Discord alerts, and MCP integration.
 
 ### Market Making Bots
 
