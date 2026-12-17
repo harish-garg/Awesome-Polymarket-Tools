@@ -46,11 +46,12 @@ Polymarket is a decentralized information markets platform where users can trade
 
 ## Analytics & Tracking
 
-### Whale Tracking
+### Whaleracking
 
 - [PolyTrack](https://polytrack.org/) - Comprehensive whale tracking with real-time alerts, leaderboards, P&L tracking, and detailed trader profiles
 - [Polywhaler](https://polywhaler.com/) - Track $10k+ trades with insider activity detection and AI-powered predictions
-- [Poly Whales Tracker](https://polywhalestracker.com/) - Elite trader monitoring with real-time alerts and historical performance analysis- [ODDS/MATE](https://www.oddsmate.ai/) - All-in-one AI sports trading agent you text in iMessage: researches games, finds markets, explains prices, gives picks with reasoning, and sends whale, volume and price-move alerts. Free to start
+- [Poly Whales Tracker](https://polywhalestracker.com/) - Elite trader monitoring with real-time alerts and historical performance analysis
+- [ODDS/MATE](https://www.oddsmate.ai/) - All-in-one AI sports trading agent you text in iMessage: researches games, finds markets, explains prices, gives picks with reasoning, and sends whale, volume and price-move alerts. Free to start
 
 ### General Analytics
 
