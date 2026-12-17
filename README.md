@@ -46,7 +46,7 @@ Polymarket is a decentralized information markets platform where users can trade
 
 ## Analytics & Tracking
 
-### Whaleracking
+### Whale Tracking
 
 - [PolyTrack](https://polytrack.org/) - Comprehensive whale tracking with real-time alerts, leaderboards, P&L tracking, and detailed trader profiles
 - [Polywhaler](https://polywhaler.com/) - Track $10k+ trades with insider activity detection and AI-powered predictions
