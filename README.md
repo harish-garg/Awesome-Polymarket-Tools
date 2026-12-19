@@ -129,6 +129,7 @@ Polymarket is a decentralized information markets platform where users can trade
 
 - [Sim.ai - Polymarket](https://sim.ai/mcp/polymarket) - MCP integration for AI agents with market listing, price data, and order book access
 
+- [QuantEdge Polymarket Quant & MCP](https://stylefuse.top/quant-arb/) - Live institutional pricing terminal (CME 30-Day Fed Funds Futures, Deribit BTC/ETH options IV surface, 122-member METAR weather ensembles vs Polymarket CLOB) with [open-source Python CLI](https://github.com/Tomsabay/polymarket-quant-x402) and Streamable-HTTP MCP / Base USDC x402 endpoints
 ### API Marketplaces
 
 - [Polymark.et](https://polymark.et/) - Comprehensive directory of Polymarket tools and products
