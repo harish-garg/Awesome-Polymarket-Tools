@@ -51,6 +51,7 @@ Polymarket is a decentralized information markets platform where users can trade
 - [PolyTrack](https://polytrack.org/) - Comprehensive whale tracking with real-time alerts, leaderboards, P&L tracking, and detailed trader profiles
 - [Polywhaler](https://polywhaler.com/) - Track $10k+ trades with insider activity detection and AI-powered predictions
 - [Poly Whales Tracker](https://polywhalestracker.com/) - Elite trader monitoring with real-time alerts and historical performance analysis
+- **[Pariflow Whale Alert](https://pariflow.com/whale-alert)** - Free, no-signup real-time Polymarket & Kalshi whale trade feed paired with 12 quantitative prediction-market calculators (No-Vig, EV, Kelly, Arbitrage) at [pariflow.com/tools](https://pariflow.com/tools).
 
 ### General Analytics
 
@@ -128,6 +129,7 @@ Polymarket is a decentralized information markets platform where users can trade
 ### AI Agent Integrations (MCP)
 
 - [Sim.ai - Polymarket](https://sim.ai/mcp/polymarket) - MCP integration for AI agents with market listing, price data, and order book access
+- **[Pariflow Agent MCP](https://github.com/Aduersarius/pariflow-agent-starter)** - Open-source 19-tool stdio MCP server and CLI (`@pariflow-market/mcp`) for prediction markets, live sports/esports odds, and 211 perpetual futures with a free $10,000 resettable DEMO paper-trading sandbox.
 
 ### API Marketplaces
 
