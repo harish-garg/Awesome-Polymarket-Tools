@@ -57,6 +57,7 @@ Polymarket is a decentralized information markets platform where users can trade
 - [Polymarket Analytics](https://polymarket-analytics.com/) - Market search, activity monitoring, and portfolio tracking across multiple platforms
 - [loki.red Polymarket Stats](https://www.loki.red/polymarket/) - Comprehensive Polymarket statistics and market insights
 - [Dune Analytics - Polymarket Dashboards](https://dune.com/browse/dashboards?q=polymarket) - Multiple community-created dashboards for volume tracking, open interest, and user analytics
+- [Freight Train](https://github.com/edtool79-collab/freight-train) - Local paper terminal for Polymarket BTC 5-minute Up/Down markets with live order books, fee-adjusted break-even, simulated fills with delay and backtest/replay, with no wallet signing or automated orders
 - [Bitquery Polymarket API](https://bitquery.io/) - Blockchain data and on-chain analytics for Polymarket smart contracts
 
 ## Trading Bots & Automation
