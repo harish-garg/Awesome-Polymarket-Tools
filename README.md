@@ -115,6 +115,7 @@ Polymarket is a decentralized information markets platform where users can trade
 - [PolyxBot](https://t.me/polyxbot) - AI-powered intelligence tool with whale tracking and predictive signals
 - [Polycool Bot](https://t.me/polycoolapp_bot) - Copy-trading tool for following winning wallets and profitable whales
 - [PolyAlertHub](https://t.me/polyalerthub) - Alert system with whale tracking, volatility monitoring, and multi-channel alerts
+- [PolyHyperAlertBot](https://t.me/PolyHyperAlertBot) - Real-time Polymarket whale alerts, Hyperliquid funding scanner, and wallet watchlists (with free feed [@TradeVeilWhales](https://t.me/TradeVeilWhales))
 
 ## Data APIs & Aggregators
 
@@ -128,6 +129,7 @@ Polymarket is a decentralized information markets platform where users can trade
 ### AI Agent Integrations (MCP)
 
 - [Sim.ai - Polymarket](https://sim.ai/mcp/polymarket) - MCP integration for AI agents with market listing, price data, and order book access
+- [Alpha402 Polymarket & Hyperliquid MCP](https://github.com/Eenki/alpha402-polymarket-hyperliquid-mcp) - Zero-dependency CLI scanner, MCP server, and HTTP 402 (Base USDC) client for Polymarket whale moves, smart-money wallet scores, and Hyperliquid funding arbitrage
 
 ### API Marketplaces
 
