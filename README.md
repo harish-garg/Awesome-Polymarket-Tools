@@ -58,7 +58,7 @@ Polymarket is a decentralized information markets platform where users can trade
 - [loki.red Polymarket Stats](https://www.loki.red/polymarket/) - Comprehensive Polymarket statistics and market insights
 - [Dune Analytics - Polymarket Dashboards](https://dune.com/browse/dashboards?q=polymarket) - Multiple community-created dashboards for volume tracking, open interest, and user analytics
 - [Bitquery Polymarket API](https://bitquery.io/) - Blockchain data and on-chain analytics for Polymarket smart contracts
-- [Provorum](https://provorum.com/markets) - Verified Polymarket trader leaderboards ranked by real profit, with every recorded position hash-chained and anchored in Bitcoin via OpenTimestamps (public ledger: github.com/provorum/ledger)
+- [Provorum](https://provorum.com/markets) - Polymarket trader leaderboards ranked by P&L since tracking began, with every recorded position hash-chained per trader and a public proof page anyone can re-check
 
 ## Trading Bots & Automation
 
