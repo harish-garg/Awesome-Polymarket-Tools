@@ -115,6 +115,7 @@ Polymarket is a decentralized information markets platform where users can trade
 - [PolyxBot](https://t.me/polyxbot) - AI-powered intelligence tool with whale tracking and predictive signals
 - [Polycool Bot](https://t.me/polycoolapp_bot) - Copy-trading tool for following winning wallets and profitable whales
 - [PolyAlertHub](https://t.me/polyalerthub) - Alert system with whale tracking, volatility monitoring, and multi-channel alerts
+- [THEY KNOW](https://t.me/polyinsider_radar_bot) - On-chain fresh insider wallet detector with Polygon Gnosis Safe nonce verification, Cluster Sweep alerts, and instant whale tracking
 
 ## Data APIs & Aggregators
 
