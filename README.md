@@ -149,6 +149,7 @@ Polymarket is a decentralized information markets platform where users can trade
 ### News & Aggregators
 
 - [BaseRateTimes](https://www.baseratetimes.com/) - News through the lens of prediction markets including Polymarket
+- [Monitor Mamdani](https://monitormamdani.com/) - NYC Mayor Zohran Mamdani promise tracker with live Polymarket and Kalshi odds next to each campaign promise
 
 ## Community
 
