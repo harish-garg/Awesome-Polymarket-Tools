@@ -58,6 +58,7 @@ Polymarket is a decentralized information markets platform where users can trade
 - [loki.red Polymarket Stats](https://www.loki.red/polymarket/) - Comprehensive Polymarket statistics and market insights
 - [Dune Analytics - Polymarket Dashboards](https://dune.com/browse/dashboards?q=polymarket) - Multiple community-created dashboards for volume tracking, open interest, and user analytics
 - [Bitquery Polymarket API](https://bitquery.io/) - Blockchain data and on-chain analytics for Polymarket smart contracts
+- [Prediction Terminal](https://predictionterminal.xyz) - The most advanced analytics platform for prediction markets. Check trader expertise with Smart Scores, spot trading styles and market signals with Smart Tags, and follow the money to see where skilled traders move. Compare odds across venues, track groups of traders and set alerts. Dig into trader and market analytics, positions, P&L, combos, live order books and topic pages, with table, calendar and bubble map views, Smart Search, watchlists, portfolio and calculators. Covers Polymarket, Kalshi, Hyperliquid and others.
 
 ## Trading Bots & Automation
 
