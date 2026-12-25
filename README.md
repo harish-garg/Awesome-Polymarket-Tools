@@ -122,6 +122,7 @@ Polymarket is a decentralized information markets platform where users can trade
 - [Polymarket Gamma API](https://gamma-api.polymarket.com/) - Official market metadata and event data API
 - [Polymarket CLOB API](https://clob.polymarket.com/) - Official trading API with order book data and execution
 - [Bitquery Polymarket GraphQL](https://graphql.bitquery.io/) - Blockchain data and smart contract events for on-chain analytics
+- [MatchWire](https://matchwire.win/polymarket-api/) - Matches Polymarket International and Polymarket US sports markets to the same game on Kalshi, Predict.fun and SX Bet, with each venue's market ID, over REST, SSE and MCP. Mapping only, no prices; API key required, paid with a 14-day Starter trial
 
 ## Infrastructure & Integrations
 
