@@ -58,6 +58,7 @@ Polymarket is a decentralized information markets platform where users can trade
 - [loki.red Polymarket Stats](https://www.loki.red/polymarket/) - Comprehensive Polymarket statistics and market insights
 - [Dune Analytics - Polymarket Dashboards](https://dune.com/browse/dashboards?q=polymarket) - Multiple community-created dashboards for volume tracking, open interest, and user analytics
 - [Bitquery Polymarket API](https://bitquery.io/) - Blockchain data and on-chain analytics for Polymarket smart contracts
+- [polyedge-audit](https://github.com/tibo-official/polyedge-audit) - Open-source zero-dependency Python CLI for Data API v2 wallet cash-flow conservation auditing, directional copy-eligibility screening, and live CLOB order-book VWAP slippage plus V2 dynamic taker-fee calculation
 
 ## Trading Bots & Automation
 
