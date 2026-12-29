@@ -122,6 +122,7 @@ Polymarket is a decentralized information markets platform where users can trade
 - [Polymarket Gamma API](https://gamma-api.polymarket.com/) - Official market metadata and event data API
 - [Polymarket CLOB API](https://clob.polymarket.com/) - Official trading API with order book data and execution
 - [Bitquery Polymarket GraphQL](https://graphql.bitquery.io/) - Blockchain data and smart contract events for on-chain analytics
+- [Poly5MCrypto](https://poly5mcrypto.com) - Tick-level order book, trade and settlement files for Polymarket's 5-minute crypto markets, with a free results tracker, backtester and results dataset
 
 ## Infrastructure & Integrations
 
